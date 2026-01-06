@@ -10,7 +10,7 @@ const contactInfo = [
     icon: <HiMail className="text-2xl" />,
     label: 'Email',
     value: 'naza.annai@gmail.com',
-    link: 'mailto:naza.annai@gmail.com',
+    link: 'mailto:poovannanpalanisamy00@gmail.com',
     color: 'primary',
   },
   {
